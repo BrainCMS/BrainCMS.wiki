@@ -5,5 +5,9 @@ To change the default home room for **new users** just signing up, edit the brai
 ## SQL Query
     UPDATE users SET home_room = 'ROOM_ID'
 
+## SQL Query
+    UPDATE `users` SET `home_room` = 'ROOM_ID';
+    ALTER TABLE `users` ALTER COLUMN `home_room` SET DEFAULT 'ROOM_ID';
+
 ## Navicat
 Try: Design Table, find home_room and then change Default to the number and save.
